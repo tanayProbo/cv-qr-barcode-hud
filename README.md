@@ -1,12 +1,12 @@
 # cv-qr-barcode-hud
 
-Cross-browser 1:1:3:1:1 QR finder and BarcodeDetector HUD (unmirrored default).
+Cross-browser QR finder HUD with live cyclable QR payloads.
 
 Live deployment: https://tanayprobo.github.io/cv-qr-barcode-hud/
 
-## Web (Full-Window)
+## Web (Full-Window Interactive)
 
-Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`).
+Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`). Interact directly with webcam motion, mouse/touch clicks, drags, scroll wheel, and synthesized WebAudio.
 
 - `H`: Toggle HUD visibility
 - `Space`: Hold to compare raw input
@@ -34,7 +34,7 @@ python main.py --sim --save-frame output.png --max-frames 30
 
 CLI controls:
 
-- Point at a QR code
+- Point at QR code
 - `f`: Toggle fullscreen
 - `s`: Save snapshot PNG
 - `q` / `Esc`: Quit
